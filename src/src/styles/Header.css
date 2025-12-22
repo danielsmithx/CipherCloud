@@ -1,0 +1,49 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(10, 14, 28, 0.8);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid #1e2743;
+}
+
+.header-container {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.header-mark {
+  width: 2.75rem;
+  height: 2.75rem;
+  display: grid;
+  place-items: center;
+  border-radius: 0.9rem;
+  background: linear-gradient(135deg, #7b4df8, #4de1ff);
+  color: #0a0e1c;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  box-shadow: 0 10px 30px rgba(82, 208, 255, 0.35);
+}
+
+.header-title {
+  margin: 0;
+  color: #e8edff;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.header-subtitle {
+  margin: 0;
+  color: #9fb1dd;
+  font-size: 0.9rem;
+}
